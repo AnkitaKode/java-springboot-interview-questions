@@ -11,6 +11,8 @@
 | Medium | 41–70 | Boot internals, JPA/Hibernate, transactions, security, API design, caching, resilience |
 | Advanced | 71–100 | Production scenarios, microservices, distributed systems, messaging, performance, observability |
 
+
+
 ---
 ## Table of Contents
 
@@ -135,6 +137,7 @@ It reduces configuration using **auto-configuration**, provides **starter depe
 **Interview line:**
 
 > "Spring Boot simplifies Spring application development by reducing boilerplate configuration and providing production-ready defaults."
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 2. What is the difference between Spring and Spring Boot?
 
@@ -156,6 +159,13 @@ Spring Boot is built on Spring and simplifies configuration and application setu
 
 > "Spring provides the framework features, while Spring Boot simplifies configuring and running Spring applications."
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 3. What are the main features of Spring Boot?
 
 **Answer:**
@@ -169,6 +179,13 @@ The major features are:
 - Externalized configuration
 - Easy REST API development
 - Minimal XML configuration
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 4. What is `@SpringBootApplication`?
 
@@ -195,6 +212,13 @@ public class Application {
 }
 ```
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 5. What does `@EnableAutoConfiguration` do?
 
 **Answer:**
@@ -207,6 +231,13 @@ For example, if Spring MVC dependencies are present, Spring Boot can automatical
 
 > "It reduces manual configuration by automatically configuring beans based on the application's classpath and configuration."
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 6. What is Spring Boot Auto-Configuration?
 
 **Answer:**
@@ -216,6 +247,13 @@ Auto-configuration automatically configures Spring components based on the appli
 For example, when we add the web starter, Spring Boot can configure Spring MVC and an embedded server.
 
 It follows a **convention-over-configuration** approach.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 7. What are Spring Boot Starter dependencies?
 
@@ -243,6 +281,13 @@ spring-boot-starter-test
 
 They avoid manually adding many individual dependencies.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 8. What is an embedded server in Spring Boot?
 
 **Answer:**
@@ -263,6 +308,13 @@ This allows us to run the application directly as a JAR:
 java -jar application.jar
 ```
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 9. How do you change the default port of a Spring Boot application?
 
 **Answer:**
@@ -274,6 +326,13 @@ server.port=8081
 ```
 
 The default HTTP port is typically **8080**.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 10. What is Dependency Injection?
 
@@ -301,7 +360,16 @@ Spring creates and manages the object.
 
 > "Dependency Injection reduces tight coupling and makes applications easier to test and maintain."
 
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 # Spring Beans & Annotations
+
+
+
+
 
 ### 11. What is a Spring Bean?
 
@@ -319,6 +387,13 @@ public class UserService {
 
 Spring detects the class and creates a bean for it.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 12. What is `@Component`?
 
 **Answer:**
@@ -334,6 +409,13 @@ public class EmailService {
 ```
 
 Spring automatically detects it through component scanning.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 13. Difference between `@Component`, `@Service`, `@Repository`, and `@Controller`?
 
@@ -358,6 +440,13 @@ public class UserService {
 
 The important point is that **`@Service`** is more descriptive for the service layer.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 14. What is `@Autowired`?
 
 **Answer:**
@@ -380,6 +469,13 @@ public class UserService {
 ```
 
 In modern Spring, if there is only one constructor, **`@Autowired`** can usually be omitted.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 15. Why is constructor injection preferred?
 
@@ -412,6 +508,13 @@ Advantages:
 
 > "I prefer constructor injection because it makes dependencies explicit and makes unit testing easier."
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 16. What is IoC?
 
 **Answer:**
@@ -430,7 +533,16 @@ UserService service = new UserService();
 
 Spring manages the object.
 
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 # REST API / Spring MVC
+
+
+
+
 
 ### 17. What is `@RestController`?
 
@@ -461,6 +573,13 @@ public class UserController {
 }
 ```
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 18. Difference between `@Controller` and `@RestController`?
 
 **Answer:**
@@ -473,6 +592,13 @@ public class UserController {
 @Controller       → View/page
 @RestController   → JSON/XML/API response
 ```
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 19. What is `@RequestMapping`?
 
@@ -494,6 +620,13 @@ We can also use specific annotations:
 @PutMapping
 @DeleteMapping
 ```
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 20. Difference between `@PathVariable` and `@RequestParam`?
 
@@ -524,6 +657,13 @@ PathVariable → /users/10
 RequestParam → /users?id=10
 ```
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 21. What is `@RequestBody`?
 
 **Answer:**
@@ -549,6 +689,13 @@ public User createUser(@RequestBody User user) {
 ```
 
 Spring uses message converters, commonly Jackson for JSON, to perform the conversion.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 22. Explain the flow of a REST API request in Spring Boot.
 
@@ -584,6 +731,13 @@ MySQL
 
 The controller handles the HTTP request, the service contains business logic, and the repository handles database operations.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 23. Why do we use Service and Repository layers?
 
 **Answer:**
@@ -603,7 +757,16 @@ This improves:
 - Separation of concerns
 - Code organization
 
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 # Configuration
+
+
+
+
 
 ### 24. What is `application.properties`?
 
@@ -621,6 +784,13 @@ spring.datasource.username=root
 
 It allows us to change configuration without changing Java source code.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 25. What is `application.yml`?
 
 **Answer:**
@@ -635,6 +805,13 @@ server:
 ```
 
 Both **`.properties`** and **`.yml`** can be used for configuration.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 26. What are Spring Profiles?
 
@@ -658,6 +835,13 @@ spring.profiles.active=dev
 
 For example, development may use a local database while production uses a cloud database.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 27. How do you read a property value in a Spring Boot application?
 
 **Answer:**
@@ -677,7 +861,16 @@ private String appName;
 
 For multiple related configuration properties, **`@ConfigurationProperties`** is generally cleaner.
 
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 # JPA / Database
+
+
+
+
 
 ### 28. What is Spring Data JPA?
 
@@ -704,6 +897,13 @@ save()
 deleteById()
 ```
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 29. Difference between JPA and Hibernate?
 
 **Answer:**
@@ -718,6 +918,13 @@ Simple way:
 JPA       → Specification
 Hibernate → Implementation
 ```
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 30. What is `@Entity`?
 
@@ -739,6 +946,13 @@ public class User {
 ```
 
 The class represents a database entity.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 31. What is `JpaRepository`?
 
@@ -766,6 +980,13 @@ count()
 
 It also supports pagination and sorting.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 32. How do you create a custom query in Spring Data JPA?
 
 **Answer:**
@@ -783,7 +1004,16 @@ Or use **`@Query`**:
 User findByEmail(@Param("email") String email);
 ```
 
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 # Exception Handling
+
+
+
+
 
 ### 33. How do you handle exceptions globally in Spring Boot?
 
@@ -810,6 +1040,13 @@ public class GlobalExceptionHandler {
 
 This prevents repeating exception-handling code in every controller.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 34. What is `ResponseEntity`?
 
 **Answer:**
@@ -830,7 +1067,16 @@ return ResponseEntity
         .body(user);
 ```
 
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 # Validation
+
+
+
+
 
 ### 35. How do you validate request data in Spring Boot?
 
@@ -871,7 +1117,16 @@ public User create(@Valid @RequestBody UserRequest request) {
 
 **`@Valid`** triggers validation.
 
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 # Testing
+
+
+
+
 
 ### 36. How do you test a Spring Boot application?
 
@@ -896,6 +1151,13 @@ We can test:
 - Repositories
 - REST APIs
 - Integration behavior
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 37. Difference between unit testing and integration testing?
 
@@ -923,7 +1185,16 @@ Controller → Service → Repository → Database
 
 > "Unit tests are fast and isolated, while integration tests verify that multiple components work correctly together."
 
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 # Actuator / Production
+
+
+
+
 
 ### 38. What is Spring Boot Actuator?
 
@@ -947,7 +1218,16 @@ For example:
 
 can be used to check application health.
 
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 # Practical Interview Questions
+
+
+
+
 
 ### 39. Your Spring Boot API is returning 500 Internal Server Error. How would you debug it?
 
@@ -968,6 +1248,13 @@ I would follow these steps:
 **Strong interview answer:**
 
 > "I would first check the logs and stack trace rather than guessing. Then I would trace the request through controller, service, repository, and database to identify the exact failure point."
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 40. Explain a typical Spring Boot project architecture.
 
@@ -1014,10 +1301,21 @@ MySQL/PostgreSQL
 
 This keeps API handling, business logic, and database access separated.
 
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ---
 
 
+
+
 ## Medium — 41–70
+
+
+
+
 
 ### 41. How does Spring Boot auto-configuration work internally?
 
@@ -1040,6 +1338,13 @@ For example, if Spring MVC dependencies are present and a web application is det
 > "Auto-configuration examines the classpath and application properties and conditionally creates beans that are not already defined by the developer."
 
 This is a frequently tested deeper Spring Boot concept.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 42. What happens when a Spring Boot application starts?
 
@@ -1069,6 +1374,13 @@ Application ready
 
 Spring creates the application context and initializes the beans before the application becomes ready to serve requests.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 43. What is the difference between `@Bean` and `@Component`?
 
 **Answer:**
@@ -1096,6 +1408,13 @@ public class AppConfig {
 
 Use **`@Bean`** when you need explicit control over object creation, especially for third-party classes.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 44. What happens if two beans of the same type are available?
 
 **Answer:**
@@ -1117,6 +1436,13 @@ Or mark one bean as the default using:
 @Primary
 ```
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 45. What are Spring Bean scopes?
 
 **Answer:**
@@ -1130,7 +1456,16 @@ Common scopes include:
 
 The default scope is **singleton**.
 
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 # JPA & Hibernate — High Priority
+
+
+
+
 
 ### 46. What is the N+1 query problem?
 
@@ -1173,6 +1508,13 @@ List<User> findUsersWithOrders();
 
 This is a particularly important JPA interview topic.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 47. What is the difference between Lazy and Eager loading?
 
 **Answer:**
@@ -1189,6 +1531,13 @@ private List<Order> orders;
 ```
 
 Lazy loading is generally preferred for large relationships because loading everything eagerly can cause unnecessary database queries and memory usage.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 48. What is the difference between `save()` and `saveAndFlush()`?
 
@@ -1210,6 +1559,13 @@ repository.saveAndFlush(user);
 
 **Important:** flushing does not necessarily mean committing the transaction.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 49. What is the persistence context in JPA?
 
 **Answer:**
@@ -1229,6 +1585,13 @@ user.setName("Ankita");
 If **`user`** is managed inside a transaction, Hibernate can detect the change and generate an **`UPDATE`** during flush/commit.
 
 This is called **dirty checking**.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 50. What is dirty checking in Hibernate?
 
@@ -1256,7 +1619,15 @@ repository.save(user);
 
 If the entity is managed, Hibernate detects the modification and generates an update when the persistence context is flushed.
 
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 # Transactions
+
+
+
 
 ### 51. How does `@Transactional` work?
 
@@ -1279,6 +1650,13 @@ public void transferMoney() {
 If an appropriate exception causes rollback, the transaction can be rolled back so that both operations don't leave the database in an inconsistent state.
 
 Spring commonly implements this using **AOP proxies**.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 52. What is the self-invocation problem with `@Transactional`?
 
@@ -1313,6 +1691,13 @@ Therefore, the transactional interceptor may not be applied.
 
 This is repeatedly highlighted as an important Spring interview gotcha.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 53. Explain transaction propagation.
 
 **Answer:**
@@ -1341,6 +1726,13 @@ It means:
 
 > Join the existing transaction if one exists; otherwise create a new transaction.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 54. What is transaction isolation?
 
 **Answer:**
@@ -1357,6 +1749,13 @@ SERIALIZABLE
 ```
 
 Higher isolation generally provides stronger consistency but can reduce concurrency.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 55. What happens if an exception occurs inside a `@Transactional` method?
 
@@ -1376,7 +1775,16 @@ For checked exceptions, we can explicitly configure:
 @Transactional(rollbackFor = Exception.class)
 ```
 
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 # Spring Security
+
+
+
+
 
 ### 56. Explain the JWT authentication flow in Spring Boot.
 
@@ -1410,6 +1818,13 @@ The server validates the signature and token validity before allowing access.
 
 JWT-based stateless authentication is a common Spring Boot interview topic.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 57. What is the difference between authentication and authorization?
 
 **Answer:**
@@ -1431,6 +1846,13 @@ ADMIN → DELETE users
 USER  → VIEW users
 ```
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 58. How would you secure a REST API in production?
 
 **Answer:**
@@ -1450,7 +1872,16 @@ I would consider:
 
 The important point is to explain **why** each layer is needed rather than simply saying "use JWT."
 
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 # REST & API Design
+
+
+
+
 
 ### 59. How would you design a scalable REST API?
 
@@ -1479,6 +1910,13 @@ GET /api/v1/products?page=0&size=20
 
 rather than returning millions of records at once.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 60. Why should we use DTOs instead of exposing JPA entities directly?
 
 **Answer:**
@@ -1505,7 +1943,16 @@ public class UserResponse {
 
 instead of directly returning the complete **`User`** entity.
 
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 # Caching & Performance
+
+
+
+
 
 ### 61. How does caching work in Spring Boot?
 
@@ -1534,6 +1981,13 @@ Subsequent requests can retrieve it from the cache.
 
 Redis is commonly used as a distributed cache.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 62. When should you NOT use caching?
 
 **Answer:**
@@ -1549,6 +2003,13 @@ I would avoid or carefully evaluate caching when:
 - Data is highly user-specific and difficult to manage safely
 
 A good interview answer mentions the **cache invalidation problem**.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 63. Your Spring Boot API is slow. How would you investigate it?
 
@@ -1587,7 +2048,16 @@ Then optimize the actual bottleneck.
 
 Production-oriented interviewers increasingly focus on this kind of troubleshooting rather than theoretical definitions. 
 
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 # Microservices
+
+
+
+
 
 ### 64. How do Spring Boot microservices communicate with each other?
 
@@ -1612,6 +2082,13 @@ Service A → Kafka → Service B
 Asynchronous communication is useful when immediate responses aren't required and we want to decouple services.
 
 Current interview material commonly compares synchronous clients and messaging approaches.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 65. What happens if one microservice is down?
 
@@ -1644,6 +2121,13 @@ Circuit Breaker
 Service B
 ```
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 66. What is a Circuit Breaker?
 
 **Answer:**
@@ -1667,6 +2151,13 @@ When failures cross a threshold, the circuit opens and requests fail fast instea
 It prevents cascading failures.
 
 Circuit breakers and resilience are repeatedly included in current Spring Boot interview material.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 67. How would you handle distributed transactions in microservices?
 
@@ -1693,6 +2184,13 @@ Two common Saga approaches are:
 - Choreography
 - Orchestration
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 68. How would you prevent duplicate payment/order processing?
 
 **Answer:**
@@ -1711,7 +2209,16 @@ If the same request arrives again, the server returns the existing result instea
 
 This is particularly important for payment APIs and distributed systems.
 
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 # Messaging / Async
+
+
+
+
 
 ### 69. When would you use Kafka instead of REST?
 
@@ -1747,6 +2254,13 @@ Advantages include:
 - Ability to replay events
 
 Kafka integration is now a common advanced Spring Boot interview area.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 70. How would you monitor a Spring Boot application in production?
 
@@ -1789,6 +2303,11 @@ I would monitor:
 
 Production interviewers increasingly ask about observability, graceful operation, configuration, and performance—not just coding Spring controllers. 
 
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ## 🔥 Highest-Priority 15 for Your Preparation
 
 For a **Java Backend / Spring Boot fresher-to-junior interview**, I'd prioritize these first:
@@ -1811,10 +2330,18 @@ For a **Java Backend / Spring Boot fresher-to-junior interview**, I'd prioritiz
 
 These are much closer to the **"I know how Spring Boot actually works"** level than simply memorizing annotations. Current 2026 interview sources particularly emphasize transactions, JPA behavior, proxies, security, resilience, performance, and production troubleshooting.
 
+
+
 ---
 
 
+
+
 ## Advanced — 71–100
+
+
+
+
 
 ### 71. What is a Spring proxy and why is it important?
 
@@ -1822,11 +2349,25 @@ These are much closer to the **"I know how Spring Boot actually works"** level
 
 A Spring proxy wraps a target bean to apply cross-cutting behavior such as transactions, security, and caching.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 72. Why can `@Transactional` fail on self-invocation?
 
 **Answer:**
 
 Spring commonly applies transactions through proxies. A method calling another method on the same object can bypass that proxy, so the transactional interceptor may not run.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 73. What is optimistic locking in JPA?
 
@@ -1834,11 +2375,25 @@ Spring commonly applies transactions through proxies. A method calling another m
 
 Optimistic locking detects conflicting updates, commonly with `@Version`, so one transaction does not silently overwrite another transaction's changes.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 74. What is pessimistic locking in JPA?
 
 **Answer:**
 
 Pessimistic locking obtains a database lock while data is being accessed or changed. It can protect critical updates but may reduce concurrency.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 75. What is an entity graph in JPA?
 
@@ -1846,11 +2401,25 @@ Pessimistic locking obtains a database lock while data is being accessed or chan
 
 An entity graph defines which relationships should be fetched for a particular operation, helping control fetch plans and avoid unnecessary queries.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 76. How would you prevent duplicate payment processing?
 
 **Answer:**
 
 Use an idempotency key, persist the key with the processing result, and return the existing result when the same request is received again.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 77. What is idempotency in a REST API?
 
@@ -1858,11 +2427,25 @@ Use an idempotency key, persist the key with the processing result, and return t
 
 An idempotent operation produces the same intended final state when the same request is repeated. It is especially important for payment and order APIs.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 78. What is graceful degradation?
 
 **Answer:**
 
 Graceful degradation keeps a service partially usable when a dependency fails, for example by returning cached or fallback data.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 79. What is bulkhead isolation?
 
@@ -1870,11 +2453,25 @@ Graceful degradation keeps a service partially usable when a dependency fails, f
 
 Bulkhead isolation limits the resources available to one workload or dependency so a failure cannot consume all resources of the application.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 80. What is retry with exponential backoff?
 
 **Answer:**
 
 It retries transient failures while increasing the delay between attempts, reducing load on an unhealthy dependency.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 81. What is distributed tracing?
 
@@ -1882,11 +2479,25 @@ It retries transient failures while increasing the delay between attempts, reduc
 
 Distributed tracing follows a request across multiple services using trace and span information, making cross-service latency and failures easier to diagnose.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 82. How would you design observability for a Spring Boot service?
 
 **Answer:**
 
 Combine structured logs, metrics, health checks, traces, correlation or trace IDs, dashboards, and alerts for latency, errors, throughput, resources, and dependency failures.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 83. How would you investigate a database bottleneck?
 
@@ -1894,11 +2505,25 @@ Combine structured logs, metrics, health checks, traces, correlation or trace ID
 
 Measure query latency, inspect SQL and execution plans, check indexes, connection-pool usage, N+1 queries, transaction scope, and database resource utilization.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 84. How would you handle a downstream service that becomes slow?
 
 **Answer:**
 
 Set timeouts, use bounded retries with backoff where appropriate, add a circuit breaker, isolate resources, and provide a controlled fallback when possible.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 85. How do you prevent a cache from serving stale data?
 
@@ -1906,11 +2531,25 @@ Set timeouts, use bounded retries with backoff where appropriate, add a circuit 
 
 Choose an appropriate TTL and invalidation strategy, update or evict cache entries after writes, and use versioning or event-based invalidation where needed.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 86. How would you design a resilient order-processing flow?
 
 **Answer:**
 
 Use idempotency, clear transaction boundaries, reliable messaging, retries for transient failures, a dead-letter strategy, and compensating actions for distributed failures.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 87. What is a dead-letter queue?
 
@@ -1918,11 +2557,25 @@ Use idempotency, clear transaction boundaries, reliable messaging, retries for t
 
 A dead-letter queue stores messages that cannot be successfully processed after the configured retry or failure policy, allowing later inspection or reprocessing.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 88. What is the difference between at-most-once and at-least-once delivery?
 
 **Answer:**
 
 At-most-once delivery may lose messages but avoids duplicates; at-least-once delivery retries messages and can produce duplicates, so consumers should often be idempotent.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 89. How do you make a Kafka consumer idempotent?
 
@@ -1930,11 +2583,25 @@ At-most-once delivery may lose messages but avoids duplicates; at-least-once del
 
 Use a unique event or business key, record processed state when needed, and make the consumer operation safe to execute more than once.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 90. How would you handle a failed message in an event-driven system?
 
 **Answer:**
 
 Retry transient failures, route persistent failures to a dead-letter queue, log enough context for diagnosis, and provide a safe reprocessing mechanism.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 91. How would you secure internal microservice communication?
 
@@ -1942,11 +2609,25 @@ Retry transient failures, route persistent failures to a dead-letter queue, log 
 
 Use authenticated service-to-service communication, TLS, authorization policies, short-lived credentials or tokens, and least-privilege access.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 92. How would you handle configuration secrets in production?
 
 **Answer:**
 
 Keep secrets outside source control, use a secret-management solution or secure environment configuration, restrict access, and rotate credentials.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 93. How would you investigate high CPU usage in a Spring Boot application?
 
@@ -1954,11 +2635,25 @@ Keep secrets outside source control, use a secret-management solution or secure 
 
 Check metrics and thread activity, identify hot code paths, inspect garbage collection and request load, and profile the application before changing resource limits.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 94. How would you investigate high memory usage?
 
 **Answer:**
 
 Check heap and non-heap metrics, garbage collection, object allocation, caches, thread counts, and heap dumps to identify retention or allocation problems.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 95. What is connection pool exhaustion?
 
@@ -1966,11 +2661,25 @@ Check heap and non-heap metrics, garbage collection, object allocation, caches, 
 
 It occurs when all database connections are busy or unavailable, causing requests to wait or fail. Investigate pool sizing, slow queries, transaction duration, and connection leaks.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 96. How would you design API versioning?
 
 **Answer:**
 
 Use a consistent strategy such as URL or header versioning, keep backward compatibility where practical, and deprecate old versions with a clear migration path.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 97. How would you handle rate limiting?
 
@@ -1978,11 +2687,25 @@ Use a consistent strategy such as URL or header versioning, keep backward compat
 
 Limit requests per client or identity using a suitable algorithm and shared store when needed, then return an appropriate response when the limit is exceeded.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 98. How would you prevent sensitive data from being exposed through APIs?
 
 **Answer:**
 
 Use DTOs, explicit response fields, validation, authorization, secure serialization, and careful logging so secrets and internal fields are not returned.
+
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ### 99. How would you handle a distributed transaction without two-phase commit?
 
@@ -1990,15 +2713,31 @@ Use DTOs, explicit response fields, validation, authorization, secure serializat
 
 Use a Saga-style workflow with local transactions and compensating actions, implemented through orchestration or choreography.
 
+
+
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
+
 ### 100. What production metrics would you monitor for a Spring Boot API?
 
 **Answer:**
 
 Track latency, throughput, error rate, CPU, memory, JVM metrics, database performance, connection pools, cache behavior, and downstream dependency failures.
 
----
+
+
+
+[⬆️ Back to Contents](#table-of-contents)
 
 ---
+
+
+
+---
+
+
 
 ## Interview Preparation Tips
 
