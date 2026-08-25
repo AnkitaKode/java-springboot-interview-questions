@@ -12,6 +12,116 @@
 | Advanced | 71–100 | Production scenarios, microservices, distributed systems, messaging, performance, observability |
 
 ---
+## Table of Contents
+
+| No. | Questions |
+|---:|---|
+| | ** Basic Questions** |
+| 1 | [What is Spring Boot?](#1-what-is-spring-boot) |
+| 2 | [What is the difference between Spring and Spring Boot?](#2-what-is-the-difference-between-spring-and-spring-boot) |
+| 3 | [What are the main features of Spring Boot?](#3-what-are-the-main-features-of-spring-boot) |
+| 4 | [What is `@SpringBootApplication`?](#4-what-is-springbootapplication) |
+| 5 | [What does `@EnableAutoConfiguration` do?](#5-what-does-enableautoconfiguration-do) |
+| 6 | [What is Spring Boot Auto-Configuration?](#6-what-is-spring-boot-auto-configuration) |
+| 7 | [What are Spring Boot Starter dependencies?](#7-what-are-spring-boot-starter-dependencies) |
+| 8 | [What is an embedded server in Spring Boot?](#8-what-is-an-embedded-server-in-spring-boot) |
+| 9 | [How do you change the default port of a Spring Boot application?](#9-how-do-you-change-the-default-port-of-a-spring-boot-application) |
+| 10 | [What is Dependency Injection?](#10-what-is-dependency-injection) |
+| 11 | [What is a Spring Bean?](#11-what-is-a-spring-bean) |
+| 12 | [What is `@Component`?](#12-what-is-component) |
+| 13 | [Difference between `@Component`, `@Service`, `@Repository`, and `@Controller`?](#13-difference-between-component-service-repository-and-controller) |
+| 14 | [What is `@Autowired`?](#14-what-is-autowired) |
+| 15 | [Why is constructor injection preferred?](#15-why-is-constructor-injection-preferred) |
+| 16 | [What is IoC?](#16-what-is-ioc) |
+| 17 | [What is `@RestController`?](#17-what-is-restcontroller) |
+| 18 | [Difference between `@Controller` and `@RestController`?](#18-difference-between-controller-and-restcontroller) |
+| 19 | [What is `@RequestMapping`?](#19-what-is-requestmapping) |
+| 20 | [Difference between `@PathVariable` and `@RequestParam`?](#20-difference-between-pathvariable-and-requestparam) |
+| 21 | [What is `@RequestBody`?](#21-what-is-requestbody) |
+| 22 | [Explain the flow of a REST API request in Spring Boot.](#22-explain-the-flow-of-a-rest-api-request-in-spring-boot) |
+| 23 | [Why do we use Service and Repository layers?](#23-why-do-we-use-service-and-repository-layers) |
+| 24 | [What is `application.properties`?](#24-what-is-applicationproperties) |
+| 25 | [What is `application.yml`?](#25-what-is-applicationyml) |
+| 26 | [What are Spring Profiles?](#26-what-are-spring-profiles) |
+| 27 | [How do you read a property value in a Spring Boot application?](#27-how-do-you-read-a-property-value-in-a-spring-boot-application) |
+| 28 | [What is Spring Data JPA?](#28-what-is-spring-data-jpa) |
+| 29 | [Difference between JPA and Hibernate?](#29-difference-between-jpa-and-hibernate) |
+| 30 | [What is `@Entity`?](#30-what-is-entity) |
+| 31 | [What is `JpaRepository`?](#31-what-is-jparepository) |
+| 32 | [How do you create a custom query in Spring Data JPA?](#32-how-do-you-create-a-custom-query-in-spring-data-jpa) |
+| 33 | [How do you handle exceptions globally in Spring Boot?](#33-how-do-you-handle-exceptions-globally-in-spring-boot) |
+| 34 | [What is `ResponseEntity`?](#34-what-is-responseentity) |
+| 35 | [How do you validate request data in Spring Boot?](#35-how-do-you-validate-request-data-in-spring-boot) |
+| 36 | [How do you test a Spring Boot application?](#36-how-do-you-test-a-spring-boot-application) |
+| 37 | [Difference between unit testing and integration testing?](#37-difference-between-unit-testing-and-integration-testing) |
+| 38 | [What is Spring Boot Actuator?](#38-what-is-spring-boot-actuator) |
+| 39 | [Your Spring Boot API is returning 500 Internal Server Error. How would you debug it?](#39-your-spring-boot-api-is-returning-500-internal-server-error-how-would-you-debug-it) |
+| 40 | [Explain a typical Spring Boot project architecture.](#40-explain-a-typical-spring-boot-project-architecture) |
+| | ** Medium Questions** |
+| 41 | [How does Spring Boot auto-configuration work internally?](#41-how-does-spring-boot-auto-configuration-work-internally) |
+| 42 | [What happens when a Spring Boot application starts?](#42-what-happens-when-a-spring-boot-application-starts) |
+| 43 | [What is the difference between `@Bean` and `@Component`?](#43-what-is-the-difference-between-bean-and-component) |
+| 44 | [What happens if two beans of the same type are available?](#44-what-happens-if-two-beans-of-the-same-type-are-available) |
+| 45 | [What are Spring Bean scopes?](#45-what-are-spring-bean-scopes) |
+| 46 | [What is the N+1 query problem?](#46-what-is-the-n1-query-problem) |
+| 47 | [What is the difference between Lazy and Eager loading?](#47-what-is-the-difference-between-lazy-and-eager-loading) |
+| 48 | [What is the difference between `save()` and `saveAndFlush()`?](#48-what-is-the-difference-between-save-and-saveandflush) |
+| 49 | [What is the persistence context in JPA?](#49-what-is-the-persistence-context-in-jpa) |
+| 50 | [What is dirty checking in Hibernate?](#50-what-is-dirty-checking-in-hibernate) |
+| 51 | [How does `@Transactional` work?](#51-how-does-transactional-work) |
+| 52 | [What is the self-invocation problem with `@Transactional`?](#52-what-is-the-self-invocation-problem-with-transactional) |
+| 53 | [Explain transaction propagation.](#53-explain-transaction-propagation) |
+| 54 | [What is transaction isolation?](#54-what-is-transaction-isolation) |
+| 55 | [What happens if an exception occurs inside a `@Transactional` method?](#55-what-happens-if-an-exception-occurs-inside-a-transactional-method) |
+| 56 | [Explain the JWT authentication flow in Spring Boot.](#56-explain-the-jwt-authentication-flow-in-spring-boot) |
+| 57 | [What is the difference between authentication and authorization?](#57-what-is-the-difference-between-authentication-and-authorization) |
+| 58 | [How would you secure a REST API in production?](#58-how-would-you-secure-a-rest-api-in-production) |
+| 59 | [How would you design a scalable REST API?](#59-how-would-you-design-a-scalable-rest-api) |
+| 60 | [Why should we use DTOs instead of exposing JPA entities directly?](#60-why-should-we-use-dtos-instead-of-exposing-jpa-entities-directly) |
+| 61 | [How does caching work in Spring Boot?](#61-how-does-caching-work-in-spring-boot) |
+| 62 | [When should you NOT use caching?](#62-when-should-you-not-use-caching) |
+| 63 | [Your Spring Boot API is slow. How would you investigate it?](#63-your-spring-boot-api-is-slow-how-would-you-investigate-it) |
+| 64 | [How do Spring Boot microservices communicate with each other?](#64-how-do-spring-boot-microservices-communicate-with-each-other) |
+| 65 | [What happens if one microservice is down?](#65-what-happens-if-one-microservice-is-down) |
+| 66 | [What is a Circuit Breaker?](#66-what-is-a-circuit-breaker) |
+| 67 | [How would you handle distributed transactions in microservices?](#67-how-would-you-handle-distributed-transactions-in-microservices) |
+| 68 | [How would you prevent duplicate payment/order processing?](#68-how-would-you-prevent-duplicate-paymentorder-processing) |
+| 69 | [When would you use Kafka instead of REST?](#69-when-would-you-use-kafka-instead-of-rest) |
+| 70 | [How would you monitor a Spring Boot application in production?](#70-how-would-you-monitor-a-spring-boot-application-in-production) |
+| | ** Advanced Questions** |
+| 71 | [What is a Spring proxy and why is it important?](#71-what-is-a-spring-proxy-and-why-is-it-important) |
+| 72 | [Why can `@Transactional` fail on self-invocation?](#72-why-can-transactional-fail-on-self-invocation) |
+| 73 | [What is optimistic locking in JPA?](#73-what-is-optimistic-locking-in-jpa) |
+| 74 | [What is pessimistic locking in JPA?](#74-what-is-pessimistic-locking-in-jpa) |
+| 75 | [What is an entity graph in JPA?](#75-what-is-an-entity-graph-in-jpa) |
+| 76 | [How would you prevent duplicate payment processing?](#76-how-would-you-prevent-duplicate-payment-processing) |
+| 77 | [What is idempotency in a REST API?](#77-what-is-idempotency-in-a-rest-api) |
+| 78 | [What is graceful degradation?](#78-what-is-graceful-degradation) |
+| 79 | [What is bulkhead isolation?](#79-what-is-bulkhead-isolation) |
+| 80 | [What is retry with exponential backoff?](#80-what-is-retry-with-exponential-backoff) |
+| 81 | [What is distributed tracing?](#81-what-is-distributed-tracing) |
+| 82 | [How would you design observability for a Spring Boot service?](#82-how-would-you-design-observability-for-a-spring-boot-service) |
+| 83 | [How would you investigate a database bottleneck?](#83-how-would-you-investigate-a-database-bottleneck) |
+| 84 | [How would you handle a downstream service that becomes slow?](#84-how-would-you-handle-a-downstream-service-that-becomes-slow) |
+| 85 | [How do you prevent a cache from serving stale data?](#85-how-do-you-prevent-a-cache-from-serving-stale-data) |
+| 86 | [How would you design a resilient order-processing flow?](#86-how-would-you-design-a-resilient-order-processing-flow) |
+| 87 | [What is a dead-letter queue?](#87-what-is-a-dead-letter-queue) |
+| 88 | [What is the difference between at-most-once and at-least-once delivery?](#88-what-is-the-difference-between-at-most-once-and-at-least-once-delivery) |
+| 89 | [How do you make a Kafka consumer idempotent?](#89-how-do-you-make-a-kafka-consumer-idempotent) |
+| 90 | [How would you handle a failed message in an event-driven system?](#90-how-would-you-handle-a-failed-message-in-an-event-driven-system) |
+| 91 | [How would you secure internal microservice communication?](#91-how-would-you-secure-internal-microservice-communication) |
+| 92 | [How would you handle configuration secrets in production?](#92-how-would-you-handle-configuration-secrets-in-production) |
+| 93 | [How would you investigate high CPU usage in a Spring Boot application?](#93-how-would-you-investigate-high-cpu-usage-in-a-spring-boot-application) |
+| 94 | [How would you investigate high memory usage?](#94-how-would-you-investigate-high-memory-usage) |
+| 95 | [What is connection pool exhaustion?](#95-what-is-connection-pool-exhaustion) |
+| 96 | [How would you design API versioning?](#96-how-would-you-design-api-versioning) |
+| 97 | [How would you handle rate limiting?](#97-how-would-you-handle-rate-limiting) |
+| 98 | [How would you prevent sensitive data from being exposed through APIs?](#98-how-would-you-prevent-sensitive-data-from-being-exposed-through-apis) |
+| 99 | [How would you handle a distributed transaction without two-phase commit?](#99-how-would-you-handle-a-distributed-transaction-without-two-phase-commit) |
+| 100 | [What production metrics would you monitor for a Spring Boot API?](#100-what-production-metrics-would-you-monitor-for-a-spring-boot-api) |
+---
+
+
 ## Basic — 1–40
 
 ### 1. What is Spring Boot?
