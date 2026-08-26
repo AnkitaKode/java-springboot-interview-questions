@@ -137,8 +137,8 @@ It reduces configuration using **auto-configuration**, provides **starter depe
 **Interview line:**
 
 > "Spring Boot simplifies Spring application development by reducing boilerplate configuration and providing production-ready defaults."
-[⬆️ Back to Contents](#table-of-contents)
 
+[⬆️ Back to Contents](#table-of-contents)
 ### 2. What is the difference between Spring and Spring Boot?
 
 **Answer:**
